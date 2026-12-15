@@ -10,6 +10,10 @@
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
+<p align="center">
+  <img src="docs/images/finflow-capital-banner.jpg" alt="FinFlow Capital — Assistente Financeiro Inteligente & Simuladores" width="100%" />
+</p>
+
 O **FinFlow Capital** é uma plataforma moderna de assessoria financeira e planejamento patrimonial que integra **Inteligência Artificial Generativa (Google Gemini)** com calculadoras matemáticas de alta precisão e agendamento de consultorias.
 
 O projeto foi refatorado e desenhado seguindo rigorosamente os padrões de **Clean Architecture (Arquitetura Limpa)** e princípios **SOLID**, assegurando total desacoplamento entre regras de negócio, infraestrutura de banco de dados, provedores de IA e interfaces visuais.
